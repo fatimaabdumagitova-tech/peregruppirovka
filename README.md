@@ -5,3 +5,5 @@
 **Играть:** https://fatimaabdumagitova-tech.github.io/peregruppirovka/
 
 Работает в браузере на компьютере, планшете и интерактивной доске; блоки можно перетаскивать пальцем или мышью.
+
+**Telegram-канал:** https://t.me/dlya_nachalnih_klassov
